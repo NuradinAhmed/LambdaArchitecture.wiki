@@ -1,0 +1,3 @@
+Welcome to the LambdaArchitecture wiki!
+
+This project builds on the lambda architecture - building robust, highly-scalable batch and real-time systems. Applying the lambda architecture with Spark, Kafka, and Cassandra. We will build full application from scratch, starting with a small application that simulates the production of data in a stream, all the way to addressing global state, non-associative calculations, application upgrades and restarts, and finally presenting real-time and batch views in Cassandra. 
